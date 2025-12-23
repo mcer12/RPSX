@@ -1,6 +1,6 @@
 # RPSX - Drop-in replacement for PSX motherboard
 
-RPSX Project is a zero compromise drop-in replacement for Playstation One Slim (PSX) motherboard, the "R" stands for Raspberry Pi (CM4). The aim being to preserve the look and feel of the original but with every modern need satisfied. That means working front panel dualshock connectors, that means working DVD drive and it also means HDMI, USB-C and other stuff.
+RPSX Project is a zero compromise drop-in replacement for Playstation One Slim (PSX) motherboard, the "R" stands for Raspberry Pi (CM4). The aim being to preserve the look and feel of the original but with Retropie and in Full HD. That means working front panel dualshock connectors, working DVD drive, HDMI and USB-C. All in the tiny PSX body.
 
 WIKI TODO
 
