@@ -15,7 +15,7 @@ Check out [Project WIKI](https://github.com/mcer12/RPSX/wiki) for detailed infor
 - **HDMI**: Full-HD HDMI output with sound and CEC.
 - **USB-C**: Two rear USB-C connectors with proper hot-plug protection and 1A power sourcing capability
 - **Front panel controller ports (optional)**: Arduino Micro can be used to add native support for the original PSX controller
-- **Working DVD drive (optional)**: With a bit of work, you can seamlessly integrate laptop DVD drive that will look and work like the original CD drive.
+- **Working DVD drive (optional)**: With a bit of work, you can seamlessly integrate laptop DVD drive that will look and work like the original CD drive. If you don't want to install a DVD drive, you can connect any USB device to the internal port.
 - **Silent**: CM4 is cooled passively via heatsink. No fans.
 - **Status LED**: There's a traditional washed-out green led, replicating the original feel. But you can disable it and use a secondary WS2812 RGB LED.
 - **Proper ON/OFF button**: When RPSX is off, it turns it ON, when it's ON, it softly turns it OFF.
